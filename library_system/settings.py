@@ -11,7 +11,7 @@ SECRET_KEY = os.environ.get(
     'local-development-only-key-change-in-production'
 )
 
-DEBUG = 'RENDER' not in os.environ
+DEBUG = True
 
 ALLOWED_HOSTS = ['127.0.0.1', 'localhost']
 
